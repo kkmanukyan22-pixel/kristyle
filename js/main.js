@@ -37,23 +37,6 @@
     el.replaceWith(makeStar(+el.dataset.star || 4, el.dataset.cls || ''));
   });
 
-  /* ---------- название на первом экране ---------- */
-  const wm = document.querySelector('.wordmark');
-  if (wm) {
-    const text = wm.textContent.trim();
-    wm.setAttribute('aria-label', text);
-    wm.textContent = '';
-    [...text].forEach((ch, i) => {
-      const s = document.createElement('span');
-      s.setAttribute('aria-hidden', 'true');
-      s.textContent = ch;
-      s.style.transitionDelay = (0.35 + i * 0.06) + 's';
-      if (i === 2) { s.className = 'i'; s.appendChild(makeStar(4, 'twinkle')); }
-      // data-break="3": перенос строки после третьей буквы (KRI / STYLE)
-      if (wm.dataset.break && i === +wm.dataset.break) { const br = document.createElement('i'); br.className = 'wm-break'; wm.appendChild(br); }
-      wm.appendChild(s);
-    });
-  }
   // «Русская сказка»: оба слова растягиваются на всю ширину, матрёшка по высоте текста
   const tale = document.querySelector('.tale-title');
   if (tale) {
@@ -80,8 +63,6 @@
     });
   });
 
-  const hero = document.querySelector('.hero');
-  if (hero) requestAnimationFrame(() => requestAnimationFrame(() => hero.classList.add('in')));
 
   /* ---------- шапка: цвет по секции под ней, прячется при прокрутке вниз ---------- */
   const header = document.querySelector('.header');

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kristyle — Kristine Manukyan, стилист, Москва</title>
-<meta name="description" content="Kristyle — стилист Кристинэ Манукян, Москва. Образы для выступлений, клипов, съёмок, разбор гардероба и консультации по цветотипу и стилю.">
+<meta name="description" content="Кристинэ Манукян — стилист музыкальных артистов. Образы для выступлений, клипов и съёмок: от идеи до примерки.">
 <meta property="og:title" content="Kristyle — Kristine Manukyan, стилист">
-<meta property="og:description" content="Образы для концертов, клипов, съёмок и повседневного гардероба.">
+<meta property="og:description" content="Стилизация музыкальных артистов для концертов, клипов и съёмок.">
 <meta property="og:type" content="website">
 <!-- TODO: og:image (1200×630) и og:url после выбора домена -->
 <meta name="theme-color" content="#B81D23">
@@ -14,11 +14,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Unbounded:wght@900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=28">
+<link rel="stylesheet" href="css/style.css?v=29">
 </head>
 <body>
 
-<header class="header on-red">
+<header class="header on-red home-header">
   <div class="wrap">
     <a class="logo" href="#top">Kristyle</a>
     <nav aria-label="Основное меню">
@@ -39,18 +39,24 @@
   <section class="hero grain" data-theme="red" data-glints>
     <div class="wrap hero-split">
       <div class="hero-left">
-      <h1 class="wordmark" data-break="3">Kristyle</h1>
-      <div class="hero-info">
-        <p class="hero-who">Kristine Manukyan · Стилист, Москва</p>
-        <p class="hero-lead">Образы для концертов, клипов, съёмок и повседневного гардероба: от референсов и концепции до примерок и финальной сборки.</p>
-        <p class="hero-note">Работаю в концертной индустрии, поэтому знаю сцену изнутри.</p>
+        <p class="hero-who">Кристинэ Манукян · стилист, Москва</p>
+        <h1 class="hero-title">Из музыки — в образ</h1>
+        <p class="hero-lead">Создаю образы для концертов, клипов и съёмок, опираясь на вашу музыку и характер.</p>
         <div class="hero-actions">
-          <a class="btn btn-black" href="https://t.me/youcancallmekris" target="_blank" rel="noopener">Написать в Telegram</a>
-          <a class="btn btn-line" href="#cases">Смотреть кейсы</a>
+          <a class="hero-primary" href="#contacts">Обсудить проект</a>
+          <a class="hero-secondary" href="#cases">Смотреть кейсы</a>
         </div>
       </div>
+      <div class="hero-works" role="group" aria-label="Избранные работы">
+        <a class="hero-work" href="cases/concert.html">
+          <div class="ph live"><img src="assets/img/concert/01.jpg" alt="Артист на сцене в доспехах и белых брюках с бахромой" fetchpriority="high"></div>
+          <span class="hero-caption">Концерт <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="hero-work" href="cases/mayak.html">
+          <div class="ph live"><img src="assets/img/mayak/03.jpg" alt="Певица МАЯК в гранж-образе на фоне серебряного занавеса"></div>
+          <span class="hero-caption">Съёмка для МАЯК <span aria-hidden="true">→</span></span>
+        </a>
       </div>
-      <div class="hero-collage ph live" data-spot><img src="assets/img/hero-collage.jpg" alt="Кристинэ Манукян, стилист"></div>
     </div>
   </section>
 
@@ -66,7 +72,7 @@
     <div class="wrap">
       <div class="s-head">
         <h2 class="s-title reveal">Услуги</h2>
-        <p class="s-note reveal">Пять форматов работы: от одного образа до полной сборки</p>
+        <p class="s-note reveal">Сцена, клип, съёмка и индивидуальная работа</p>
       </div>
       <div class="services">
         <article class="service reveal">
@@ -102,7 +108,7 @@
         </article>
       </div>
       <div class="price-note reveal">
-        <p>Стоимость обсуждаем лично</p>
+        <p>Стоимость зависит от сроков, количества образов и объёма работы.</p>
         <a class="btn btn-sand" href="#contacts">Обсудить задачу</a>
       </div>
     </div>
@@ -113,7 +119,7 @@
     <div class="wrap">
       <div class="s-head">
         <h2 class="s-title reveal">Кейсы</h2>
-        <p class="s-note reveal">Каждый кейс: задача, идея, процесс и результат</p>
+        <p class="s-note reveal">От задачи артиста до готового образа</p>
       </div>
       <div class="cases">
         <a class="case-card reveal" href="cases/mayak.html">
@@ -132,7 +138,7 @@
           <h3>Образы на выступление</h3>
         </a>
         <a class="case-card reveal" href="cases/consultation.html">
-          <div class="ph live" style="aspect-ratio:20/11"><img src="assets/img/consultation/cover.jpg?v=2" alt="Палитра подходящих цветов и портрет клиентки" loading="lazy"><span class="go">→</span></div>
+          <div class="ph live"><img src="assets/img/consultation/cover.jpg?v=2" alt="Палитра подходящих цветов и портрет клиентки" loading="lazy"><span class="go">→</span></div>
           <div class="case-meta"><span>Консультация</span><span>Частная клиентка</span></div>
           <h3>Цветотип и стиль</h3>
         </a>
@@ -146,7 +152,7 @@
       <div class="s-head">
         <h2 class="s-title reveal">Как проходит работа</h2>
       </div>
-      <p class="intro-quote reveal"><i data-star="4" data-cls="twinkle"></i>Я не начинаю с вопроса «что тебе надеть?». Сначала понимаю, что вы хотите сказать образом.</p>
+      <p class="intro-quote reveal"><i data-star="4" data-cls="twinkle"></i>Сначала обсуждаем, что вы хотите сказать своим образом.</p>
       <ol class="steps">
         <li class="step reveal"><h3>Запрос и бриф</h3><p>Короткий бриф или сообщение: для чего нужен образ, какая музыка, дата, пожелания.</p></li>
         <li class="step reveal"><h3>Референсы и мудборд</h3><p>Собираю референсы и мудборд, вы согласуете.</p></li>
@@ -162,10 +168,10 @@
   <!-- КОНТАКТЫ -->
   <section class="s s-red grain" id="contacts" data-theme="red" data-glints>
     <div class="wrap">
-      <h2 class="contact-big reveal">Давайте<br>соберём образ</h2>
+      <h2 class="contact-big reveal">Обсудим проект</h2>
       <div class="contact-grid">
         <div class="reveal">
-          <a class="btn btn-black" href="https://t.me/youcancallmekris" target="_blank" rel="noopener" style="margin-bottom:var(--s6)">Написать в Telegram</a>
+          <p class="contact-intro">Расскажите, для чего нужен образ и когда он должен быть готов. Если есть трек или референсы, приложите ссылки. Начать можно с заявки или сообщения в Telegram.</p>
           <ul class="channels">
             <li><a href="https://t.me/youcancallmekris" target="_blank" rel="noopener"><span>Telegram</span><small>@youcancallmekris</small></a></li>
             <li><a href="https://www.instagram.com/omagakris/" target="_blank" rel="noopener"><span>Instagram</span><small>@omagakris</small></a></li>
@@ -178,7 +184,7 @@
           <input type="hidden" name="_subject" value="Новая заявка с сайта Kristyle">
           <input type="hidden" name="_template" value="table">
           <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <h3>Или оставьте заявку</h3>
+          <h3>Заявка на стилизацию</h3>
           <div class="field full">
             <label for="f-name">Имя артиста или название проекта</label>
             <input id="f-name" name="Имя или проект" required autocomplete="name">
@@ -192,25 +198,26 @@
               <option>Образы для съёмки</option>
               <option>Разбор гардероба</option>
               <option>Консультация</option>
+              <option>Другая задача / пока не знаю</option>
             </select>
           </div>
           <div class="field">
-            <label for="f-date">Дата события или съёмки</label>
+            <label for="f-date">Дата события или съёмки (если известна)</label>
             <input id="f-date" name="Дата" type="date">
           </div>
           <div class="field full">
-            <label for="f-music">Ссылка на музыку</label>
+            <label for="f-music">Ссылка на музыку (если есть)</label>
             <input id="f-music" name="Музыка" type="url" placeholder="https://">
           </div>
           <div class="field full">
-            <label for="f-refs">Референсы <span style="text-transform:none;letter-spacing:0">(необязательно)</span></label>
-            <textarea id="f-refs" name="Референсы" placeholder="Ссылки на Pinterest, фото, описание"></textarea>
+            <label for="f-refs">О проекте и референсы (необязательно)</label>
+            <textarea id="f-refs" name="О проекте и референсы" placeholder="Что должен передать образ? Можно добавить ссылки на референсы."></textarea>
           </div>
           <div class="field full">
             <label for="f-contact">Как с вами связаться</label>
             <input id="f-contact" name="Как связаться" required placeholder="Telegram, телефон или почта">
           </div>
-          <div class="full"><button class="btn btn-sand" type="submit">Отправить</button></div>
+          <div class="full"><button class="btn btn-sand" type="submit">Отправить заявку</button></div>
           <p class="form-msg" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -225,7 +232,7 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=11"></script>
+<script src="js/main.js?v=12"></script>
 <script type="module" src="js/metal-buttons.js?v=1"></script>
 </body>
 </html>
